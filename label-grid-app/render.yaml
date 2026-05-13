@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: wntr-label-grid
+    runtime: docker
+    plan: free
+    healthCheckPath: /
